@@ -270,7 +270,7 @@ static void test_p101_fmtmsg(struct p101_env *env, struct p101_error *err)
                 native_child_status = 77;
                 goto native_child_done_;
             }
-            int native_result = p101_fmtmsg(native_env, native_err, 0, "p101", 0, "p101", "p101", "p101");
+            int native_result = p101_fmtmsg(native_env, native_err, MM_PRINT, "p101:wrapper", MM_INFO, "wrapper smoke", MM_NULLACT, MM_NULLTAG);
             (void)native_result;
             if(p101_error_has_error(native_err))
             {

@@ -1,0 +1,3 @@
+function	function_usr	domain	symbol_header	linux_faults	macos_faults	freebsd_faults	posix_faults	linux_conditional	macos_conditional	freebsd_conditional
+p101_fmtmsg	c:@F@p101_fmtmsg	system	fmtmsg.h	MM_NOCON,MM_NOMSG,MM_NOTOK	MM_NOCON,MM_NOMSG,MM_NOTOK	MM_NOCON,MM_NOMSG,MM_NOTOK	MM_NOCON,MM_NOMSG,MM_NOTOK			
+p101_openlog	c:@F@p101_openlog	errno	errno.h	EMFILE,ENFILE	EMFILE,ENFILE	EMFILE,ENFILE	EMFILE,ENFILE			
